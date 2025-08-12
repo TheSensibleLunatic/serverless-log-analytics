@@ -1,0 +1,1 @@
+// Lambda function to process logs from Kinesis.
